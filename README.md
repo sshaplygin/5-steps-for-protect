@@ -2,7 +2,7 @@
 
 ## Дисклеймер
 
-Текущий пример не является продакешн рещением. Данным сервис существует в качестве примера для статьи. [🔗 Ссылка на статью](https://tproger.ru/preview/5-wagov-dlya-zashhity-backend--chek-list-ot-uyazvimostej)
+Текущий пример не является продакешн решением. Данным сервис существует в качестве примера для статьи. [🔗 Ссылка на статью](https://tproger.ru/preview/5-wagov-dlya-zashhity-backend--chek-list-ot-uyazvimostej)
 
 ## Функциональные требования
 
@@ -28,7 +28,7 @@
 
 ## Технологии
 
-- Golang
+- [Go/Golang](https://go.dev/)
 - [DuckDB](https://duckdb.org/)
 - [Echo](https://echo.labstack.com/)
-- Zap
+- [Zap logger](https://github.com/uber-go/zap)
