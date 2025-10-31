@@ -2,7 +2,7 @@
 
 ## Дисклеймер
 
-Текущий пример не является продакешн решением. Данным сервис существует в качестве примера для статьи. [🔗 Ссылка на статью](https://tproger.ru/preview/5-wagov-dlya-zashhity-backend--chek-list-ot-uyazvimostej)
+Текущий пример не является продакешн решением. Данным сервис существует в качестве примера для статьи. [🔗 Ссылка на статью](https://tproger.ru/articles/5-wagov-dlya-zashhity-backend--chek-list-ot-uyazvimostej)
 
 ## Функциональные требования
 
